@@ -14,7 +14,7 @@ const styles = StyleSheet.create(
             marginTop: 10,
         },
         input: {
-            borderColor: 'blue',
+            borderColor: 'lightblue',
             borderWidth: 2,
             padding: 10,
             marginTop: 5,
